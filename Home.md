@@ -4,10 +4,12 @@ _Fecha de entrega:_ 31 de agosto de 2022.
 
 ## Planificación por módulos
 ### Módulo 1
-- SCRUM:                Crear las historias de usuarios, estimar SP y hs. 
-                        Jira: https://acmaccan.atlassian.net/jira/software/projects/APA/boards/7/backlog
+- SCRUM:                Crear las historias de usuarios, estimar SP y hs.
+
+  Jira: https://acmaccan.atlassian.net/jira/software/projects/APA/boards/7/backlog
 - FIGMA:                Diseñar el prototipo del portfolio.
-                        Figma: https://www.figma.com/file/wGZzbgwo12vjppGRG50DCN/Portfolio-Argentina-Programa
+
+  Figma: https://www.figma.com/file/wGZzbgwo12vjppGRG50DCN/Portfolio-Argentina-Programa
 - GITHUB:               Crear el repositorio en GitHub. Branch: main.
 
 ### Módulo 2
@@ -17,9 +19,7 @@ _Fecha de entrega:_ 31 de agosto de 2022.
 
 ### Módulo 3
 - SCRUM:                Crear las historias de usuarios, estimar SP y hs.
-- ANGULAR:              En base a la maqueta, crear una aplicación SPA.
-                        Instalación de Angular CLi global: npm install -g @angular/cli
-                        
+- ANGULAR:              En base a la maqueta, crear una aplicación SPA.                        
 - GITHUB:               Subir desarrollo al repositorio. Branch: angular-frontend.
 
 ### Módulo 4
